@@ -30,7 +30,7 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
 .intro-strip h2{font-size:clamp(1.6rem,4.5vw,2.3rem);margin:5px 0 0;color:var(--navy);letter-spacing:-.03em}
 .course{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin:24px auto 34px;box-shadow:0 12px 35px #15233b0b}
 .course-top{padding:25px 26px 22px}
-.course-grid{display:grid;grid-template-columns:220px 1fr;gap:25px;align-items:center}
+.course-grid{display:grid;grid-template-columns:240px 1fr;gap:25px;align-items:center}
 .cover{min-height:245px;border-radius:16px;background:linear-gradient(145deg,#101d38,#263e64);color:#fff;padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
 .cover-mark{font-size:.7rem;letter-spacing:.18em;font-weight:900;color:#a9c4e8;text-transform:uppercase}
 .cover-title{font-weight:950;font-size:1.5rem;line-height:1.08;letter-spacing:-.04em;max-width:180px}
@@ -59,8 +59,39 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
 .cta-area p{margin:0 0 16px;color:#526174;font-size:1rem}
 .wa{display:inline-flex;justify-content:center;align-items:center;gap:10px;background:var(--green);color:#fff!important;text-decoration:none;padding:16px 28px;border-radius:11px;font-weight:900;font-size:1.05rem;box-shadow:0 7px 17px #15965b30}
 .wa svg{width:22px;height:22px;fill:currentColor}
+.cover-img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 12px 26px #101d382b;background:#eef1f5}
 .bottom-space{height:28px}
-@media(max-width:650px){.wrap{width:min(100% - 22px,980px)}.hero{padding:37px 0 28px}.course{border-radius:17px;margin:18px auto 25px}.course-top{padding:18px}.course-grid{grid-template-columns:1fr;gap:18px}.cover{min-height:190px}.cover-title{font-size:1.65rem;max-width:250px}.details{padding:21px 18px 22px}.price-panel{padding:14px}.video-frame{border-radius:12px}.cta-area{padding:19px 14px}.wa{width:100%}}
+@media(max-width:650px){.wrap{width:min(100% - 22px,980px)}.hero{padding:37px 0 28px}.course{border-radius:17px;margin:18px auto 25px}.course-top{padding:18px}.course-grid{grid-template-columns:1fr;gap:18px}.cover-title{font-size:1.65rem;max-width:250px}.details{padding:21px 18px 22px}.price-panel{padding:14px}.video-frame{border-radius:12px}.cta-area{padding:19px 14px}.wa{width:100%}}
+
+body{font-weight:500;color:#0f1a2b;-webkit-font-smoothing:antialiased}
+.hero p{font-weight:600;color:#fff}
+.watch{background:linear-gradient(135deg,#ffd24a,#ff9d1c);color:#1a1200;border-radius:14px;padding:16px 18px;margin:0 0 18px;text-align:center;font-weight:900;font-size:1.25rem;line-height:1.3;text-transform:uppercase;letter-spacing:.02em;box-shadow:0 10px 26px #00000040}
+.watch small{display:block;font-size:.88rem;font-weight:800;text-transform:none;letter-spacing:0;margin-top:5px}
+.video-section{padding-top:22px}
+.course-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.cover-img{max-width:340px}
+.rating{justify-content:center}
+.course{border:1px solid #d3dce8;box-shadow:0 18px 45px #15233b1a}
+.product-title{font-weight:900;color:#0b1730}
+.creator{font-weight:700;color:#4a566b}
+.price-panel{width:100%;max-width:430px;background:#f1faf5;border:2px solid #bfe6d0;text-align:left}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed #b5dcc6}
+.cur{font-weight:800;font-size:1rem;color:#17334f}
+.px{text-align:right}
+.now{display:block;font-size:1.6rem;font-weight:950;color:#0e7545;line-height:1.1}
+.prow s{display:block;color:#7d8696;font-size:1rem;font-weight:700;text-decoration-color:#d93025;text-decoration-thickness:2px}
+.price-panel .discount{margin-top:12px}
+.description{color:#0f1a2b;font-weight:600}
+.description strong,.description h3{font-weight:900;color:#0b1730}
+.description ul,.description ol{list-style:none;padding:0;margin:10px 0 20px;counter-reset:n}
+.description li{position:relative;padding:0 0 0 42px;margin:13px 0;counter-increment:n}
+.description li:before{position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.95rem}
+.description ul li:before{content:"\2713";background:#15965b;color:#fff}
+.description ol li:before{content:counter(n);background:#101d38;color:#f4c34e}
+.remember{margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(135deg,#101d38,#1c3a63);color:#fff;text-align:center;font-size:1.2rem;font-weight:800;line-height:1.4}
+.remember b{color:#f4c34e}
+.remember+.cta-area{margin-top:14px}
+.wa{font-size:1.1rem;padding:17px 30px}
 </style>
 </head>
 <body>
@@ -76,6 +107,7 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
 
 <section class="video-section" aria-label="Introduction video">
   <div class="video-shell">
+    <div class="watch">⚠️ Very important: watch the video before you message me<small>Watch it first, then tap WhatsApp. It answers most of your questions.</small></div>
     <div class="video-frame">
       <iframe src="https://www.youtube-nocookie.com/embed/SNLMz9xDH7s?rel=0" title="Affiliate marketing introduction video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
@@ -92,19 +124,16 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
   <article class="course" id="beginners-guide">
     <div class="course-top">
       <div class="course-grid">
-        <div class="cover" role="img" aria-label="Course cover for Beginners Guide To Affiliate Marketing">
-          <div class="cover-mark">Affiliate Marketing Training</div>
-          <div class="cover-title">BEGINNERS<br><span>GUIDE</span><br>TO AFFILIATE MARKETING</div>
-          <div class="cover-by">BY VICTOR NATHEL</div>
-        </div>
+        <img class="cover-img" src="cover-beginners.jpg" alt="Course cover: Beginners Guide To Affiliate Marketing">
         <div>
           <h2 class="product-title">Beginners Guide To Affiliate Marketing</h2>
           <p class="creator">Created by Victor Nathel</p>
           <div class="rating"><span class="stars" aria-label="5 stars">★★★★★</span><strong>325 Ratings</strong></div>
           <div class="price-panel">
             <div class="price-label">Discounted price</div>
-            <div class="price-now">GH¢420.00 <span style="font-size:.76em">/ $35.00</span></div>
-            <div class="price-old">Original price: <s>GH¢717.58 / $56.45</s></div>
+            <div class="prow"><span class="cur">🇳🇬 Nigeria</span><span class="px"><span class="now">₦40,000</span><s>₦75,000</s></span></div>
+            <div class="prow"><span class="cur">🇬🇭 Ghana</span><span class="px"><span class="now">GH¢420.00</span><s>GH¢701.68</s></span></div>
+            <div class="prow"><span class="cur">🌍 International (USD)</span><span class="px"><span class="now">$35.00</span><s>$56.45</s></span></div>
             <div class="discount">Enroll on discount</div>
           </div>
         </div>
@@ -152,6 +181,7 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
         <p>👇 Tap the WhatsApp button below to enroll and start earning online.</p>
         <p>🔥 Remember: The best time to start was yesterday. The next best time is now.</p>
       </div>
+      <div class="remember"><b>Remember:</b> we don’t just sell a course, we sell a career.</div>
       <div class="cta-area">
         <h3>Interested in this course?</h3>
         <p>Contact us directly on WhatsApp.</p>
@@ -163,19 +193,16 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
   <article class="course" id="amss">
     <div class="course-top">
       <div class="course-grid">
-        <div class="cover" role="img" aria-label="Course cover for Affiliate Marketing Sales Secrets">
-          <div class="cover-mark">Affiliate Marketing Training</div>
-          <div class="cover-title">AFFILIATE<br><span>MARKETING</span><br>SALES SECRETS</div>
-          <div class="cover-by">BY VICTOR NATHEL</div>
-        </div>
+        <img class="cover-img" src="cover-amss.jpg" alt="Course cover: Affiliate Marketing Sales Secrets">
         <div>
           <h2 class="product-title">Affiliate Marketing Sales Secret (AMSS)</h2>
           <p class="creator">Created by Victor Nathel</p>
           <div class="rating"><span class="stars" aria-label="5 stars">★★★★★</span><strong>868 Ratings</strong></div>
           <div class="price-panel">
             <div class="price-label">Discounted price</div>
-            <div class="price-now">GH¢800.00 <span style="font-size:.76em">/ $60.00</span></div>
-            <div class="price-old">Original price: <s>GH¢1,757.16 / $135.00</s></div>
+            <div class="prow"><span class="cur">🇳🇬 Nigeria</span><span class="px"><span class="now">₦75,000</span><s>₦150,000</s></span></div>
+            <div class="prow"><span class="cur">🇬🇭 Ghana</span><span class="px"><span class="now">GH¢800.00</span><s>GH¢1,757.16</s></span></div>
+            <div class="prow"><span class="cur">🌍 International (USD)</span><span class="px"><span class="now">$60.00</span><s>$135.00</s></span></div>
             <div class="discount">Enroll on discount</div>
           </div>
         </div>
@@ -200,6 +227,7 @@ h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.1;letter-spacing:-.04em;marg
         <p>He has raised millionaires from scratch through his regular trainings online and some of his students have succefully quit their salary jobs and focused on Affiliate Marketing today.</p>
         <p><strong>Learning from the right person is the fastest route to success.</strong></p>
       </div>
+      <div class="remember"><b>Remember:</b> we don’t just sell a course, we sell a career.</div>
       <div class="cta-area">
         <h3>Interested in this course?</h3>
         <p>Contact us directly on WhatsApp.</p>
